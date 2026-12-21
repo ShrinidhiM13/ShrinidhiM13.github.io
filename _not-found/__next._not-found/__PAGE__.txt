@@ -1,28 +1,26 @@
-2:"$Sreact.fragment"
-3:"/_next/static/chunks/3se43-p2dp9jn.js"
-4:"/_next/static/chunks/30e_d-y_6sein.js"
-5:"/_next/static/chunks/3z8o47wkmsz_n.js"
-6:"/_next/static/chunks/1s-1i3jmu_qm7.js"
-7:"/_next/static/chunks/3bt-b466srzbl.js"
-8:I[39756,["$3","$4","$5","$6","$7"],"default"]
-9:I[37457,["$3","$4","$5","$6","$7"],"default"]
-e:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
-f:"$Sreact.suspense"
-12:"ViewportBoundary"
-13:I[97367,["$3","$4","$5","$6","$7"],"$12"]
-14:"MetadataBoundary"
-15:I[97367,["$3","$4","$5","$6","$7"],"$14"]
-16:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
-b:X
-b:C
-c:X
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"display-flex position-relative padding-bottom-160 flex-column center fill min-height-0 min-width-0","children":[["$","span",null,{"className":"font-display font-strong font-xl margin-bottom-s","style":{},"children":"404"}],["$","h1",null,{"className":"font-display font-default font-xs text-wrap-balance neutral-on-background-strong margin-bottom-l","style":{},"children":"Page Not Found"}],["$","span",null,{"className":"neutral-on-background-weak","style":{},"children":"The page you are looking for does not exist."}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$c"}}]]
-1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shrinidhi M"}],["$","meta","1",{"name":"description","content":"MCA student in Mangalore. Web apps, AI tools, and data projects."}],["$","link","2",{"rel":"canonical","href":"https://shrinidhim13.github.io/"}],["$","meta","3",{"property":"og:title","content":"Shrinidhi M"}],["$","meta","4",{"property":"og:description","content":"MCA student in Mangalore. Web apps, AI tools, and data projects."}],["$","meta","5",{"property":"og:url","content":"https://shrinidhim13.github.io/"}],["$","meta","6",{"property":"og:image","content":"https://shrinidhim13.github.io/images/og/home.jpg"}],["$","meta","7",{"property":"og:image:alt","content":"Shrinidhi M"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Shrinidhi M"}],["$","meta","11",{"name":"twitter:description","content":"MCA student in Mangalore. Web apps, AI tools, and data projects."}],["$","meta","12",{"name":"twitter:image","content":"https://shrinidhim13.github.io/images/og/home.jpg"}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.16mjq2yxd2sby.ico","sizes":"32x32","type":"image/x-icon"}],["$","$L16","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$c"}},"u":"$@18","b":"C9wZSGhqMHgJLylWgmJU4"}
-10:null
-18:true
-c:300
-c:C
-a:"$undefined"
-17:"$undefined"
-11:"$undefined"
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+13:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2utlhqf8q1ugb.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page-shell not-found","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"section-heading","children":"Page not found"}],["$","a",null,{"href":"/","className":"pill-pair pill-pair-secondary","children":["$","span",null,{"className":"pill-label","children":"Back home"}]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2utlhqf8q1ugb.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"_3f-36G_variable _0bjUvq_variable s6uLTa_variable","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Shrinidhi M\",\"url\":\"https://shrinidhim13.github.io\",\"email\":\"mailto:shrinidhim9168@gmail.com\",\"jobTitle\":\"Software Developer\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Mangaluru\",\"addressRegion\":\"Karnataka\",\"addressCountry\":\"IN\"},\"sameAs\":[\"https://github.com/ShrinidhiM13\",\"https://www.linkedin.com/in/shrinidhim2004/\"]}"}}]}],["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"Skip to content"}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"page-shell not-found","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"section-heading","children":"Page not found"}],["$","a",null,{"href":"/","className":"pill-pair pill-pair-secondary","children":["$","span",null,{"className":"pill-label","children":"Back home"}]}]]}],[]]}]]}]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#030308"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shrinidhi M — Software Developer"}],["$","meta","1",{"name":"description","content":"MCA student building web apps, SaaS products, and practical AI tools."}],["$","link","2",{"rel":"canonical","href":"https://shrinidhim13.github.io/"}],["$","meta","3",{"property":"og:title","content":"Shrinidhi M — Software Developer"}],["$","meta","4",{"property":"og:description","content":"MCA student building web apps, SaaS products, and practical AI tools."}],["$","meta","5",{"property":"og:url","content":"https://shrinidhim13.github.io/"}],["$","meta","6",{"property":"og:image","content":"https://shrinidhim13.github.io/images/og/home.jpg"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"Shrinidhi M"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Shrinidhi M — Software Developer"}],["$","meta","13",{"name":"twitter:description","content":"MCA student building web apps, SaaS products, and practical AI tools."}],["$","meta","14",{"name":"twitter:image","content":"https://shrinidhim13.github.io/images/og/home.jpg"}],["$","link","15",{"rel":"icon","href":"/favicon.ico?favicon.16mjq2yxd2sby.ico","sizes":"32x32","type":"image/x-icon"}],["$","$L13","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$6"}},"u":"$@15","b":"m0T7vKwy5fPPcogFOnfjN"}
+d:null
+6:300
+15:true
+6:C
+8:"$undefined"
+5:"$undefined"
+14:"$undefined"
+e:"$undefined"
