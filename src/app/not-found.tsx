@@ -1,15 +1,11 @@
-import { Column, Heading, Text } from "@once-ui-system/core";
-
 export default function NotFound() {
   return (
-    <Column as="section" fill center paddingBottom="160">
-      <Text marginBottom="s" textVariant="display-strong-xl">
-        404
-      </Text>
-      <Heading marginBottom="l" textVariant="display-default-xs">
-        Page Not Found
-      </Heading>
-      <Text onBackground="neutral-weak">The page you are looking for does not exist.</Text>
-    </Column>
+    <main className="page-shell not-found">
+      <span className="eyebrow">404</span>
+      <h1 className="section-heading">Page not found</h1>
+      <a href="/" className="pill-pair pill-pair-secondary">
+        <span className="pill-label">Back home</span>
+      </a>
+    </main>
   );
 }
