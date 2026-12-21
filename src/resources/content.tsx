@@ -11,13 +11,12 @@ import {
   Social,
   Work,
 } from "@/types";
-import { Line, Row, SmartLink, Text } from "@once-ui-system/core";
 
 const person: Person = {
   firstName: "Shrinidhi",
   lastName: "M",
   name: "Shrinidhi M",
-  role: "Full-Stack & AI Developer",
+  role: "MCA Student & Developer",
   avatar: "/images/avatar.jpg",
   email: "shrinidhim9168@gmail.com",
   location: "Asia/Kolkata",
@@ -27,8 +26,8 @@ const person: Person = {
 
 const newsletter: Newsletter = {
   display: false,
-  title: <>Stay in touch with {person.firstName}</>,
-  description: <>Occasional updates on projects, hackathons, and research.</>,
+  title: <></>,
+  description: <></>,
 };
 
 const backToTop: BackToTop = {
@@ -45,7 +44,7 @@ const search: Search = {
   actions: {
     theme: "Switch light or dark theme",
     copyEmail: "Copy email address",
-    emailCopied: "Email address copied.",
+    emailCopied: "Email copied.",
     rss: "RSS feed",
   },
 };
@@ -83,56 +82,32 @@ const home: Home = {
   path: "/",
   image: "/images/og/home.jpg",
   label: "Home",
-  title: `${person.name} — Portfolio`,
-  description:
-    "Full-stack web, AI/LLM, and data analytics portfolio of Shrinidhi M — MCA candidate, published DRISHTI-2026 researcher, and UGC NET-qualified developer from Mangalore, India.",
-  headline: <>Building practical web apps, AI workflows, and data systems</>,
+  title: "Shrinidhi M",
+  description: "MCA student in Mangalore. Web apps, AI tools, and data projects.",
+  headline: <>Shrinidhi M</>,
   featured: {
-    display: true,
-    title: (
-      <Row gap="12" vertical="center">
-        <strong className="ml-4">DRISHTI-2026</strong>{" "}
-        <Line background="brand-alpha-strong" vert height="20" />
-        <Text marginRight="4" onBackground="brand-medium">
-          Research paper · 18 Dec 2026
-        </Text>
-      </Row>
-    ),
-    href: "/blog/drishti-2026-research-paper",
+    display: false,
+    title: <></>,
+    href: "/",
   },
   subline: (
     <>
-      I&apos;m {person.firstName}, an MCA candidate at{" "}
-      <Text as="span" weight="strong">
-        Canara College, Mangalore
-      </Text>
-      . I build full-stack web platforms, AI/LLM integrations, and analytics tools — and I&apos;ve
-      delivered 5 client websites, participated in 6+ hackathons, and presented at DRISHTI-2026.
+      MCA student at Canara College, Mangalore. I build web apps, AI tools, and data projects.
     </>
   ),
-  availability: "Open to internships & developer roles",
-  ticker: [
-    "Python",
-    "PHP & Laravel",
-    "Flask",
-    "LLMs & RAG",
-    "LangGraph",
-    "MySQL & Redis",
-    "REST APIs",
-    "Cloud & Docker",
-  ],
+  availability: "",
+  ticker: [],
   contact: {
-    title: "Let's build something useful",
-    description:
-      "Open to software engineering, full-stack, AI, and data analytics opportunities. Reach out anytime.",
+    title: "Contact",
+    description: "Email, LinkedIn, or GitHub.",
     links: ["Email", "LinkedIn", "GitHub"],
   },
   galleryMarquee: {
-    title: "Gallery",
-    linkLabel: "All photos",
+    title: "",
+    linkLabel: "",
   },
   featuredPosts: {
-    title: "Highlights & Certificates",
+    title: "Highlights",
     linkLabel: "View all",
   },
 };
@@ -140,10 +115,10 @@ const home: Home = {
 const about: About = {
   path: "/about",
   label: "About",
-  title: `About – ${person.name}`,
-  description: `Background, work experience, education, and technical skills of ${person.name}, ${person.role} from Mangalore, India.`,
+  title: "About – Shrinidhi M",
+  description: "Resume, education, experience, and skills of Shrinidhi M.",
   tableOfContent: {
-    display: true,
+    display: false,
     subItems: false,
   },
   avatar: {
@@ -161,62 +136,34 @@ const about: About = {
         Aspiring IT professional pursuing an MCA degree with a strong foundation in computer
         science and programming. Eager to apply my skills in a dynamic role within a leading
         organization. Known for being a fast learner, able to adapt quickly to new challenges.
-        Outside coursework, I build full-stack and AI projects, compete in hackathons (6+), hold a{" "}
-        <a href="/blog/ugc-net-june-2026/" className="inline-link">
-          UGC NET June 2026 qualification (94.19 percentile)
-        </a>
-        , and presented a{" "}
-        <a href="/blog/drishti-2026-research-paper/" className="inline-link">
-          research paper at DRISHTI-2026
-        </a>
-        .
       </>
     ),
   },
   work: {
     display: true,
-    title: "Work Experience",
+    title: "Experience",
     experiences: [
       {
         company: "Arkatva.in",
         timeframe: "Present",
-        role: "Freelance Web Developer — Mangalore, India",
-        achievements: [
-          <>
-            Designed, developed, and deployed 5 client websites end-to-end, managing requirements,
-            implementation, and delivery.
-          </>,
-        ],
+        role: "Freelance Web Developer — Mangalore",
+        achievements: [<>Delivered 5 client websites end-to-end.</>],
         images: [],
       },
       {
         company: "Career Ladder Technologies Pvt. Ltd.",
         timeframe: "Jun 2026 – Aug 2026",
-        role: "Data Analytics & Business Intelligence Intern (90+ hrs)",
-        achievements: [
-          <>
-            Completed a 90+ hour internship focused on data analytics, reporting, and business
-            intelligence workflows.
-          </>,
-        ],
+        role: "Data Analytics & BI Intern (90+ hrs)",
+        achievements: [<>90+ hour internship in data analytics and business intelligence.</>],
         images: [],
       },
       {
         company: "UnifyCX",
         timeframe: "Jul 2025 – Oct 2025",
-        role: "Graduate Engineering Trainee — Mangalore, India",
+        role: "Graduate Engineering Trainee — Mangalore",
         achievements: [
-          <>
-            Supported Bluehost &amp; HostGator via live chat, resolving MySQL, cPanel, DNS, domain,
-            WordPress, email, and billing issues.
-          </>,
-          <>
-            Troubleshot server and website issues efficiently using shell commands, phpMyAdmin, and
-            hosting control panels.{" "}
-            <SmartLink href="https://www.linkedin.com/feed/update/urn:li:activity:7354916273857683457/">
-              LinkedIn post ↗
-            </SmartLink>
-          </>,
+          <>Supported Bluehost &amp; HostGator (MySQL, cPanel, DNS, WordPress, email, billing).</>,
+          <>Troubleshooting via shell commands and phpMyAdmin.</>,
         ],
         images: [],
       },
@@ -228,89 +175,44 @@ const about: About = {
     institutions: [
       {
         name: "Canara College, Mangalore",
-        description: (
-          <>
-            Master of Computer Applications (MCA) · Nov 2025 – Nov 2027 (Expected) · Current:{" "}
-            <strong>80.9%</strong> ·{" "}
-            <SmartLink href="https://www.linkedin.com/feed/update/urn:li:activity:7394782607756029952/">
-              LinkedIn post ↗
-            </SmartLink>
-          </>
-        ),
+        description: <>MCA · Nov 2025 – Nov 2027 (Expected) · 80.9%</>,
       },
       {
         name: "SDM College of Business Management, Mangalore",
-        description: (
-          <>
-            Bachelor of Computer Applications (BCA) · Jul 2022 – Jul 2025 · <strong>85.7%</strong>{" "}
-            ·{" "}
-            <SmartLink href="https://www.linkedin.com/feed/update/urn:li:activity:7353697175261925376/">
-              LinkedIn post ↗
-            </SmartLink>
-          </>
-        ),
+        description: <>BCA · Jul 2022 – Jul 2025 · 85.7%</>,
       },
       {
         name: "DR NSAM PU College, Mangalore",
-        description: (
-          <>
-            II PUC (Pre-University) · Jun 2020 – Apr 2022 · <strong>85%</strong>
-          </>
-        ),
+        description: <>II PUC · Jun 2020 – Apr 2022 · 85%</>,
       },
     ],
   },
   technical: {
     display: true,
-    title: "Technical Skills",
+    title: "Skills",
     skills: [
       {
         title: "Languages",
-        description: <>Core programming and database languages used across projects and internships.</>,
-        tags: [
-          { name: "Python", icon: "python" },
-          { name: "PHP", icon: "php" },
-          { name: "SQL (MySQL)", icon: "mysql" },
-          { name: "C", icon: "document" },
-        ],
+        description: <>Python, PHP, SQL (MySQL), C</>,
+        tags: [],
         images: [],
       },
       {
-        title: "Frameworks & Web",
-        description: <>Building full-stack web apps, REST APIs, and responsive client sites.</>,
-        tags: [
-          { name: "HTML & CSS", icon: "html" },
-          { name: "Laravel", icon: "laravel" },
-          { name: "Flask", icon: "flask" },
-          { name: "WordPress", icon: "wordpress" },
-          { name: "REST APIs", icon: "openLink" },
-        ],
+        title: "Web & Frameworks",
+        description: <>HTML, CSS, Laravel, Flask, WordPress, REST APIs</>,
+        tags: [],
         images: [],
       },
       {
         title: "AI, ML & Data",
-        description: <>LLM workflows, grounded extraction, supervised ML, and analytics tooling.</>,
-        tags: [
-          { name: "LLMs & RAG", icon: "sparkle" },
-          { name: "LangGraph & LangChain", icon: "rocket" },
-          { name: "scikit-learn", icon: "scikitlearn" },
-          { name: "pandas", icon: "pandas" },
-          { name: "NumPy", icon: "numpy" },
-          { name: "Snowflake", icon: "snowflake" },
-          { name: "Alteryx", icon: "grid" },
-        ],
+        description: <>LLMs, RAG, LangGraph, LangChain, scikit-learn, pandas, NumPy, Snowflake, Alteryx</>,
+        tags: [],
         images: [],
       },
       {
         title: "Cloud & Tools",
-        description: <>Deployment, version control, containers, and server hosting administration.</>,
-        tags: [
-          { name: "AWS (Basic)", icon: "aws" },
-          { name: "GCP (Basic)", icon: "gcp" },
-          { name: "Docker", icon: "docker" },
-          { name: "Git & GitHub", icon: "git" },
-          { name: "Vercel", icon: "rocket" },
-        ],
+        description: <>AWS &amp; GCP (Basic), Docker, Git, GitHub, Vercel</>,
+        tags: [],
         images: [],
       },
     ],
@@ -319,28 +221,23 @@ const about: About = {
 
 const blog: Blog = {
   path: "/blog",
-  label: "Highlights",
-  title: "Highlights, Research & Certificates",
-  description: `Publications, exam qualifications, hackathons, competition certificates, and workshops by ${person.name}`,
-  mobileToc: {
-    title: "On this page",
-  },
-  resumeReading: {
-    prompt: "Pick up where you left off?",
-    action: "Continue",
-  },
+  label: "Notes",
+  title: "Notes",
+  description: "Paper, UGC-NET, hackathons, certificates, and workshops.",
+  mobileToc: { title: "On this page" },
+  resumeReading: { prompt: "Pick up where you left off?", action: "Continue" },
   quoteShare: {
     toolbar: "Share quote",
-    shareOn: (platform) => `Share quote on ${platform}`,
+    shareOn: (platform) => `Share on ${platform}`,
     copy: "Copy quote",
-    copied: "Quote copied to clipboard",
-    copyFailed: "Couldn't copy the quote",
-    hint: "Quote selected. Press Tab to share it.",
+    copied: "Copied.",
+    copyFailed: "Copy failed.",
+    hint: "Press Tab to share.",
   },
   tagFilter: {
     all: "All",
-    label: "Filter highlights by topic",
-    results: (count, tag) => `${count} ${count === 1 ? "item" : "items"} in ${tag}`,
+    label: "Filter",
+    results: (count, tag) => `${count} in ${tag}`,
   },
   postMeta: {
     updated: "Updated",
@@ -350,76 +247,51 @@ const blog: Blog = {
     reads: (formatted, count) => `${formatted} ${count === 1 ? "read" : "reads"}`,
   },
   likes: {
-    label: (count, kind) => `Like this ${kind}, ${count} ${count === 1 ? "like" : "likes"}`,
+    label: (count, kind) => `Like this ${kind}, ${count}`,
   },
   imageZoom: {
-    open: (alt) => (alt ? `View larger: ${alt}` : "View image larger"),
+    open: (alt) => (alt ? `View ${alt}` : "View image"),
   },
 };
 
 const work: Work = {
   path: "/work",
   label: "Projects",
-  title: `Projects – ${person.name}`,
-  description: `Selected full-stack, AI/LLM, and machine learning projects by ${person.name}`,
+  title: "Projects – Shrinidhi M",
+  description: "Selected projects by Shrinidhi M.",
   relatedWriting: {
-    title: "Related highlights",
-    fromProject: "From the project",
+    title: "Related",
+    fromProject: "Project",
   },
   projectNavigation: {
     label: "More projects",
-    previous: "Previous project",
-    next: "Next project",
+    previous: "Previous",
+    next: "Next",
   },
 };
 
 const gallery: Gallery = {
   path: "/gallery",
   label: "Gallery",
-  title: `Gallery – ${person.name}`,
-  description: `Moments from hackathons, conferences, campus life, and treks — ${person.name}`,
+  title: "Gallery",
+  description: "",
   copyrightNotice: (year) => `© ${year} ${person.name}`,
   viewer: {
-    display: true,
-    deepLink: true,
+    display: false,
+    deepLink: false,
     optimizeImages: false,
     labels: {
       dialog: "Photo viewer",
-      open: (alt) => `View ${alt}`,
-      close: "Close photo viewer",
-      previous: "Previous photo",
-      next: "Next photo",
-      counter: (current, total) => `Photo ${current} of ${total}`,
-      error: "Couldn't load this photo",
-      retry: "Try again",
+      open: (alt) => alt,
+      close: "Close",
+      previous: "Previous",
+      next: "Next",
+      counter: (c, t) => `${c} / ${t}`,
+      error: "Error",
+      retry: "Retry",
     },
   },
-  images: [
-    {
-      src: "/images/gallery/forgex-hackathon-2026.jpg",
-      alt: "Shrinidhi M at ForgeX 2026 Hackathon hosted by Pace Wisdom Solutions",
-      title: "ForgeX 2026 Hackathon — Pace Wisdom Solutions",
-      year: "2026",
-    },
-    {
-      src: "/images/gallery/western-ghats-trek.jpg",
-      alt: "Shrinidhi M trekking in the misty Western Ghats",
-      title: "Western Ghats Trek",
-      year: "2025",
-    },
-    {
-      src: "/images/gallery/campus-portrait.jpg",
-      alt: "Shrinidhi M outdoor traditional portrait",
-      title: "Traditional Day Portrait",
-      year: "2026",
-    },
-    {
-      src: "/images/gallery/drishti-conference-2026.jpg",
-      alt: "Shrinidhi M at DRISHTI-2026 4th International Conference at VCET Puttur",
-      title: "DRISHTI-2026 International Conference — VCET Puttur",
-      year: "2026",
-    },
-  ],
+  images: [],
 };
 
 export {

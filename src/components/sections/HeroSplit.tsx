@@ -1,108 +1,70 @@
-import {
-  Button,
-  Column,
-  Heading,
-  Media,
-  Row,
-  StatusIndicator,
-  Tag,
-  Text,
-} from "@once-ui-system/core";
-import { HoloFx, RevealFx, TiltFx } from "@once-ui-system/fx";
-import { about, home, person, routes } from "@/resources";
-import { isRouteEnabled } from "@/utils/routes";
+import { Column, Heading, Icon, Media, Row, Text } from "@once-ui-system/core";
+import { home, person } from "@/resources";
 
 export function HeroSplit() {
   return (
     <Row
       fillWidth
-      gap="64"
+      gap="48"
       vertical="center"
-      paddingTop="40"
-      s={{ direction: "column-reverse", gap: "32", paddingTop: "8" }}
+      paddingTop="24"
+      s={{ direction: "column-reverse", gap: "24", paddingTop: "8" }}
     >
-      <Column flex={7} gap="24">
-        {home.featured.display && isRouteEnabled(home.featured.href) && (
-          <RevealFx horizontal="start">
-            <Tag
-              variant="announce"
-              background="brand-alpha-weak"
-              paddingX="12"
-              paddingY="4"
-              onBackground="neutral-strong"
-              textVariant="label-default-s"
-              arrow={false}
-              href={home.featured.href}
-            >
-              <Row paddingY="2">{home.featured.title}</Row>
-            </Tag>
-          </RevealFx>
-        )}
-        <RevealFx translateY="8" delay={100} horizontal="start">
-          <Heading as="h1" textVariant="display-strong-l" wrap="balance">
-            {home.headline}
-          </Heading>
-        </RevealFx>
-        <RevealFx translateY="8" delay={200} horizontal="start">
-          <Text textVariant="heading-default-l" onBackground="neutral-weak" wrap="pretty">
-            {home.subline}
-          </Text>
-        </RevealFx>
-        <RevealFx delay={300} horizontal="start" paddingTop="8">
-          <Row gap="12" wrap>
-            {routes["/work"] && (
-              <Button href="/work" size="m" weight="default" arrowIcon>
-                See work
-              </Button>
-            )}
-            {routes["/about"] && (
-              <Button href={about.path} variant="secondary" size="m" weight="default">
-                About me
-              </Button>
-            )}
-          </Row>
-        </RevealFx>
+      <Column flex={7} gap="16">
+        <Heading as="h1" textVariant="display-strong-l">
+          {home.headline}
+        </Heading>
+        <Text textVariant="body-default-l" onBackground="neutral-weak" wrap="pretty">
+          {home.subline}
+        </Text>
+        <Row gap="8" wrap paddingTop="8">
+          <a
+            href="/Shrinidhi_M_Resume_20122026.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero-btn hero-btn-primary"
+          >
+            <Icon name="document" size="xs" />
+            <span>Resume PDF</span>
+          </a>
+          <a
+            href="https://github.com/ShrinidhiM13"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero-btn"
+          >
+            <Icon name="github" size="xs" />
+            <span>GitHub</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/shrinidhim2004/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero-btn"
+          >
+            <Icon name="linkedin" size="xs" />
+            <span>LinkedIn</span>
+          </a>
+          <a href={`mailto:${person.email}`} className="hero-btn">
+            <Icon name="email" size="xs" />
+            <span>Email</span>
+          </a>
+        </Row>
       </Column>
-      <Column flex={5} maxWidth="24rem" s={{ maxWidth: "20rem" }}>
-        <RevealFx translateY="16" delay={150}>
-          <TiltFx fillWidth radius="xl" intensity={0.6}>
-            <HoloFx fillWidth radius="xl" overflow="hidden">
-              <Column fillWidth radius="xl" overflow="hidden" border="neutral-alpha-medium">
-                <Media
-                  priority
-                  src={person.avatar}
-                  alt={person.name}
-                  aspectRatio="4 / 5"
-                  sizes="(max-width: 768px) 320px, 384px"
-                  radius="none"
-                />
-                <Row
-                  position="absolute"
-                  bottom="0"
-                  left="0"
-                  fillWidth
-                  padding="16"
-                  gap="12"
-                  vertical="center"
-                  horizontal="between"
-                  background="surface"
-                  backdropBlur="m"
-                  borderTop
-                >
-                  <Column gap="4">
-                    <Text textVariant="heading-strong-s">{person.name}</Text>
-                    <Text textVariant="label-default-s" onBackground="neutral-weak">
-                      {person.role}, Mangalore
-                    </Text>
-                  </Column>
-                  {home.availability && (
-                    <StatusIndicator pulse tone="success" size="s" aria-label={home.availability} />
-                  )}
-                </Row>
-              </Column>
-            </HoloFx>
-          </TiltFx>
-        </RevealFx>
+      <Column flex={4} maxWidth="16.5rem" s={{ maxWidth: "15rem" }} gap="8">
+        <Column fillWidth radius="l" overflow="hidden" border="neutral-alpha-medium">
+          <Media
+            priority
+            src="/images/hero.jpg"
+            alt="Shrinidhi M"
+            aspectRatio="4 / 5"
+            sizes="(max-width: 768px) 240px, 264px"
+            radius="none"
+          />
+        </Column>
+        <Text textVariant="label-default-xs" onBackground="neutral-weak" align="center">
+          Mangalore, India
+        </Text>
       </Column>
     </Row>
   );

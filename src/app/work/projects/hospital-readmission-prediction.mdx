@@ -1,40 +1,22 @@
 ---
 title: "Hospital Readmission Prediction"
 publishedAt: "2026-08-05"
-summary: "End-to-end machine learning pipeline and interactive analytics dashboard predicting 30-day hospital readmission risk (94.6% accuracy, 0.9882 ROC-AUC)."
-image: "/images/projects/hospital-readmission-prediction/cover.jpg"
-images:
-  - "/images/projects/hospital-readmission-prediction/cover.jpg"
-team:
-  - name: "Shrinidhi M"
-    role: "Developer"
-    avatar: "/images/avatar.jpg"
-    linkedIn: "https://www.linkedin.com/in/shrinidhim2004/"
+summary: "ML model and Flask dashboard predicting 30-day readmission risk (94.6% acc, 0.9882 AUC)."
+link: "https://github.com/ShrinidhiM13/pds-final"
+images: []
 ---
 
-## Links
+- **GitHub:** [ShrinidhiM13/pds-final](https://github.com/ShrinidhiM13/pds-final)
 
-- **GitHub Repository (Public):** [ShrinidhiM13/pds-final](https://github.com/ShrinidhiM13/pds-final)
+## Results
 
-## Overview
+Evaluated on 88,138 synthetic admission records (30 features, 80/20 split):
 
-An end-to-end supervised ML pipeline and web dashboard built to predict 30-day hospital readmission risk (`readmitted_30d`) across **88,138 synthetic admission records** spanning **30 clinical, demographic, physiological, and financial features**.
-
-## Model Evaluation
-
-Trained and evaluated on an 80/20 train-test split (17,628 test instances):
-
-| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
+| Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Random Forest (100 trees)** | **94.6%** | 93.2% | 89.8% | 91.5% | **0.9882** |
-| Logistic Regression (baseline) | 88.4% | 83.5% | 79.4% | 81.4% | 0.9548 |
+| Random Forest (100 trees) | 94.6% | 93.2% | 89.8% | 91.5% | 0.9882 |
+| Logistic Regression | 88.4% | 83.5% | 79.4% | 81.4% | 0.9548 |
 
-## Features & Deployment
+## Stack
 
-- **Risk Prediction API:** Accepts clinical inputs, applies label encoding, returns exact probability %, risk tier (`HIGH` / `MODERATE` / `LOW`), and contributing factors.
-- **Interactive Analytics:** Visualized with **Chart.js** across model diagnostics and cohort distributions.
-- **Deployment:** Deployed cleanly as a Flask serverless application on **Vercel**.
-
-## Tech Stack
-
-- Python, Flask, scikit-learn, pandas, NumPy, joblib, Chart.js, Vercel
+Python, Flask, scikit-learn, pandas, NumPy, Chart.js, Vercel

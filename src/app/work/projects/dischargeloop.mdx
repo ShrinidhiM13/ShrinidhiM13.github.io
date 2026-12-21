@@ -1,38 +1,24 @@
 ---
 title: "DischargeLoop"
 publishedAt: "2026-12-07"
-summary: "AI-powered post-discharge care assistant built at ForgeX 2026 Hackathon (Pace Wisdom Solutions) automating care plans, voice calls, and patient follow-ups via HeyKoala AI."
-image: "/images/projects/dischargeloop/cover.jpg"
-images:
-  - "/images/projects/dischargeloop/cover.jpg"
-  - "/images/highlights/forgex-hero.jpg"
+summary: "Post-discharge care assistant with HeyKoala AI calls, built at ForgeX 2026 (Pace Wisdom Solutions)."
+link: "https://github.com/ShrinidhiM13/ForgeX-hackathon-arkatva"
+images: []
 related:
   - "hackathons-and-builds"
-team:
-  - name: "Shrinidhi M"
-    role: "Developer"
-    avatar: "/images/avatar.jpg"
-    linkedIn: "https://www.linkedin.com/in/shrinidhim2004/"
 ---
 
-## Links
+- **Event:** ForgeX 2026 Hackathon, Pace Wisdom Solutions (2-day, team of 2 with Anish Poojary)
+- **GitHub:** [ShrinidhiM13/ForgeX-hackathon-arkatva](https://github.com/ShrinidhiM13/ForgeX-hackathon-arkatva)
+- **LinkedIn:** [Post (7 Dec 2026)](https://www.linkedin.com/feed/update/urn:li:activity:7535697654417137664/)
 
-- **GitHub Repository (Public):** [ShrinidhiM13/ForgeX-hackathon-arkatva](https://github.com/ShrinidhiM13/ForgeX-hackathon-arkatva)
-- **LinkedIn Post (Dec 7, 2026):** [ForgeX 2026 Hackathon — DischargeLoop](https://www.linkedin.com/feed/update/urn:li:activity:7535697654417137664/)
+## What it does
 
-## Overview
+- Parses discharge PDFs (PyMuPDF) with PII redaction.
+- Generates follow-up care plans (LangGraph, OpenAI).
+- Sends automated AI voice calls and reminders via HeyKoala AI API.
+- Tracks responses and escalates issues to Doctor, Nurse, and Admin portals (PWA).
 
-Built **DischargeLoop** during the 2-day **ForgeX 2026 Hackathon** organized by **Pace Wisdom Solutions** (team of 2, with teammate **Anish Poojary**). DischargeLoop is an AI-powered post-discharge care assistant that replaces manual hospital follow-up calls with an automated, structured workflow.
+## Stack
 
-## How It Works
-
-1. **Discharge Summary Analysis** — Parses uploaded PDF discharge summaries using **PyMuPDF** with **PII redaction** before sending text to the LLM.
-2. **Follow-Up Care Plan Generation** — Generates structured patient follow-up schedules and instructions using **LangGraph / LangChain / OpenAI**.
-3. **Automated AI Voice Calls** — Places outbound calls and patient reminders through the **HeyKoala AI API**.
-4. **Response Tracking & Escalations** — Receives webhook responses, tracks patient adherence, and escalates flagged responses to clinical staff via Doctor, Nurse, and Admin portals.
-
-## Tech Stack
-
-- **Backend & AI:** Python, Flask, LangGraph, LangChain, OpenAI API, HeyKoala AI API, PyMuPDF, APScheduler
-- **Data & Caching:** SQLAlchemy, MySQL, Redis
-- **Frontend & Deployment:** Responsive PWA (Doctor / Nurse / Admin dashboards), Vercel
+Python, Flask, LangGraph, OpenAI API, HeyKoala AI API, PyMuPDF, SQLAlchemy, MySQL, Redis, Vercel

@@ -25,7 +25,7 @@ const routes: RoutesConfig = {
   "/about": true,
   "/work": true,
   "/blog": true,
-  "/gallery": true,
+  "/gallery": false,
 };
 
 const display: DisplayConfig = {
@@ -171,10 +171,10 @@ const socialSharing: SocialSharingConfig = {
 // are never included.
 const seo: SeoConfig = {
   // /sitemap-images.xml lists your gallery photos for image search, and robots.txt points to it
-  imageSitemap: true,
+  imageSitemap: false,
   // Structured data on /gallery: each photo with its size, your name as creator and credit,
   // and a copyright notice (gallery.copyrightNotice in content.tsx)
-  galleryStructuredData: true,
+  galleryStructuredData: false,
   // /llms.txt is a plain-text guide to your site for AI assistants. fullText adds
   // /llms-full.txt with the full text of every project and post. Set either to false to 404 it.
   llmsTxt: {

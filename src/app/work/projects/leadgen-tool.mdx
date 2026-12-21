@@ -1,33 +1,20 @@
 ---
 title: "LeadGen Tool"
 publishedAt: "2026-07-09"
-summary: "Automated local business lead-generation platform for web agencies with HTTP/SSL auditing, DeepSeek AI cold-outreach generation, CRM filtering, and AWS CloudFormation."
-image: "/images/projects/leadgen-tool/cover.jpg"
-images:
-  - "/images/projects/leadgen-tool/cover.jpg"
-team:
-  - name: "Shrinidhi M"
-    role: "Developer"
-    avatar: "/images/avatar.jpg"
-    linkedIn: "https://www.linkedin.com/in/shrinidhim2004/"
+summary: "Local business lead finder and DeepSeek outreach tool for web agencies. Private repository."
+images: []
 ---
 
-## Repository Visibility
+- **Status:** Private repository (source not public)
 
-This project lives in a **private repository**, so the source code link is not publicly listed.
+## What it does
 
-## Overview
+- Searches local businesses by keyword and location (Serper Places API).
+- Audits HTTP status, SSL, and basic site checks via cURL.
+- Generates 50–60 word cold outreach copy via DeepSeek API.
+- Background PHP CLI runner, CRM status filters, and WhatsApp/email quick links.
+- AWS CloudFormation template for EC2 setup.
 
-**LeadGen Tool** is an automated local-business discovery and outreach platform built specifically for web agencies to find prospects, audit existing websites, and craft tailored pitches asynchronously.
+## Stack
 
-## Key Features
-
-- **Automated Business Discovery:** Queries local businesses by keyword and location using the **Serper Places API**.
-- **Website & SSL Auditor:** Checks HTTP status codes, SSL certificate validity, mobile viewport setup, and basic design heuristics via cURL.
-- **AI Outreach Copywriter:** Uses the **DeepSeek API** to generate concise, customized 50–60 word cold outreach messages, editable via a prompt-setup UI.
-- **Async CLI Runner & CRM Dashboard:** Background PHP CLI workers update progress in real time; dashboard supports filtering, bulk status updates, and quick WhatsApp/email outreach links.
-- **Infrastructure:** Includes an **AWS CloudFormation** template and deployment script for EC2 provisioning.
-
-## Tech Stack
-
-- PHP 8.2+, MySQL (PDO), JavaScript, DeepSeek API, Serper Places API, AWS (EC2, CloudFormation)
+PHP 8.2+, MySQL, DeepSeek API, Serper API, JavaScript, AWS (EC2, CloudFormation)
