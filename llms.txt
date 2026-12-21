@@ -1,31 +1,30 @@
 # Shrinidhi M
 
-> Full-stack web, AI/LLM, and data analytics portfolio of Shrinidhi M — MCA candidate, published DRISHTI-2026 researcher, and UGC NET-qualified developer from Mangalore, India.
+> MCA student in Mangalore. Web apps, AI tools, and data projects.
 
-Aspiring IT professional pursuing an MCA degree with a strong foundation in computer science and programming. Eager to apply my skills in a dynamic role within a leading organization. Known for being a fast learner, able to adapt quickly to new challenges. Outside coursework, I build full-stack and AI projects, compete in hackathons (6+), hold a UGC NET June 2026 qualification (94.19 percentile), and presented a research paper at DRISHTI-2026.
+Aspiring IT professional pursuing an MCA degree with a strong foundation in computer science and programming. Eager to apply my skills in a dynamic role within a leading organization. Known for being a fast learner, able to adapt quickly to new challenges.
 
 The full text of every post and project is at https://shrinidhim13.github.io/llms-full.txt.
 
 ## Pages
-- [Home](https://shrinidhim13.github.io/): Full-stack web, AI/LLM, and data analytics portfolio of Shrinidhi M — MCA candidate, published DRISHTI-2026 researcher, and UGC NET-qualified developer from Mangalore, India.
-- [About](https://shrinidhim13.github.io/about): Background, work experience, education, and technical skills of Shrinidhi M, Full-Stack & AI Developer from Mangalore, India.
-- [Projects](https://shrinidhim13.github.io/work): Selected full-stack, AI/LLM, and machine learning projects by Shrinidhi M
-- [Highlights](https://shrinidhim13.github.io/blog): Publications, exam qualifications, hackathons, competition certificates, and workshops by Shrinidhi M
-- [Gallery](https://shrinidhim13.github.io/gallery): Moments from hackathons, conferences, campus life, and treks — Shrinidhi M
+- [Home](https://shrinidhim13.github.io/): MCA student in Mangalore. Web apps, AI tools, and data projects.
+- [About](https://shrinidhim13.github.io/about): Resume, education, experience, and skills of Shrinidhi M.
+- [Projects](https://shrinidhim13.github.io/work): Selected projects by Shrinidhi M.
+- [Notes](https://shrinidhim13.github.io/blog): Paper, UGC-NET, hackathons, certificates, and workshops.
 
 ## Projects
-- [DischargeLoop](https://shrinidhim13.github.io/work/dischargeloop): AI-powered post-discharge care assistant built at ForgeX 2026 Hackathon (Pace Wisdom Solutions) automating care plans, voice calls, and patient follow-ups via HeyKoala AI.
-- [Student Organization System](https://shrinidhim13.github.io/work/student-organization-system): All-in-one campus club management platform (Skyline) built in 24 hours at the Odoo x NMIT Bangalore Hackathon ’26 onsite finals.
-- [ArkHRMS](https://shrinidhim13.github.io/work/arkhrms): Multi-tenant HRMS SaaS built with PHP Laravel, MySQL, Redis, and PWA featuring Platform, Admin, and Employee portals.
-- [Hospital Readmission Prediction](https://shrinidhim13.github.io/work/hospital-readmission-prediction): End-to-end machine learning pipeline and interactive analytics dashboard predicting 30-day hospital readmission risk (94.6% accuracy, 0.9882 ROC-AUC).
-- [LeadGen Tool](https://shrinidhim13.github.io/work/leadgen-tool): Automated local business lead-generation platform for web agencies with HTTP/SSL auditing, DeepSeek AI cold-outreach generation, CRM filtering, and AWS CloudFormation.
+- [DischargeLoop](https://shrinidhim13.github.io/work/dischargeloop): Post-discharge care assistant with HeyKoala AI calls, built at ForgeX 2026 (Pace Wisdom Solutions).
+- [Student Organization System](https://shrinidhim13.github.io/work/student-organization-system): Campus club management platform (Skyline) built in 24 hours at Odoo x NMIT Bangalore ’26 finals.
+- [ArkHRMS](https://shrinidhim13.github.io/work/arkhrms): Multi-tenant HRMS SaaS with Platform, Admin, and Employee portals. Private repository.
+- [Hospital Readmission Prediction](https://shrinidhim13.github.io/work/hospital-readmission-prediction): ML model and Flask dashboard predicting 30-day readmission risk (94.6% acc, 0.9882 AUC).
+- [LeadGen Tool](https://shrinidhim13.github.io/work/leadgen-tool): Local business lead finder and DeepSeek outreach tool for web agencies. Private repository.
 
-## Highlights
-- [DRISHTI-2026: Grounded Supplier Extraction with Small Local LLMs](https://shrinidhim13.github.io/blog/drishti-2026-research-paper): Presented research paper on trustworthy supplier information extraction from web pages using small local LLMs with source grounding on 18 December 2026.
-- [6+ Hackathons: From 24-Hour Sprints to AI Products](https://shrinidhim13.github.io/blog/hackathons-and-builds): Highlights from participating in 6+ college and company-organized hackathons, with direct LinkedIn posts and public GitHub repositories.
-- [UGC-NET June 2026 Qualified — 94.19 Percentile](https://shrinidhim13.github.io/blog/ugc-net-june-2026): Qualified for Assistant Professor and Ph.D. Admission in UGC-NET June 2026 with 172/300 (94.1958372 percentile) in Computer Science and Applications.
-- [Awards, Competition Certificates & Workshops](https://shrinidhim13.github.io/blog/awards-competitions-and-certificates): Complete verified record of inter-college coding and web design certificates, exact dates, the Rajya Puraskar Award, and workshops with LinkedIn links.
-- [Campus Tech Leadership, Events & Teaching](https://shrinidhim13.github.io/blog/leadership-and-campus-initiatives): Organizing college coding events, building the SYGMA 2025 fest website, peer teaching networking concepts, and community extension activities.
+## Notes
+- [DRISHTI-2026 Paper Presentation](https://shrinidhim13.github.io/blog/drishti-2026-research-paper): Presented paper on small local LLMs with source grounding at VCET Puttur (ISBN: 978-93-346-4550-7).
+- [Hackathons (6+)](https://shrinidhim13.github.io/blog/hackathons-and-builds): ForgeX 2026, Odoo x NMIT ’26 Finals, Odoo ’26, Solveathon 1.0, and more.
+- [UGC-NET June 2026 Qualified](https://shrinidhim13.github.io/blog/ugc-net-june-2026): 94.19 percentile (172/300) in Computer Science and Applications (087).
+- [Competitions, Awards & Workshops](https://shrinidhim13.github.io/blog/awards-competitions-and-certificates): Inter-college IT fest certificates, Rajya Puraskar Award, and workshops.
+- [Campus Events & Teaching](https://shrinidhim13.github.io/blog/leadership-and-campus-initiatives): SYGMA 2025 website & Syntax Saga, Inspire 2024, peer teaching, and school outreach.
 
 ## Contact
 - GitHub: https://github.com/ShrinidhiM13

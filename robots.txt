@@ -20,4 +20,3 @@ User-Agent: Meta-ExternalAgent
 Allow: /
 
 Sitemap: https://shrinidhim13.github.io/sitemap.xml
-Sitemap: https://shrinidhim13.github.io/sitemap-images.xml
