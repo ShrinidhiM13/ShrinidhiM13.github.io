@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0s__an9thyjmh.js"
+4:"/_next/static/chunks/2_ory6qr-6bfn.js"
+5:"/_next/static/chunks/2v5ma66opa-fz.js"
+6:"/_next/static/chunks/2l7iyq83zeq8e.js"
+7:"/_next/static/chunks/3hsw-c4_b6n7n.js"
+8:"/_next/static/chunks/2w4zzxi2c7rsq.js"
+9:"/_next/static/chunks/1uvgdd6hbv5_v.js"
+a:"/_next/static/chunks/2if-nakmgdkzu.js"
+b:I[39756,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+c:I[37457,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+11:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"$17"]
+19:I[27201,["$3","$4","$5","$6","$7","$8","$9","$a"],"IconMark"]
+e:X
+e:C
+f:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"display-flex position-relative padding-bottom-160 flex-column center fill min-height-0 min-width-0","children":[["$","span",null,{"className":"font-display font-strong font-xl margin-bottom-s","style":{},"children":"404"}],["$","h1",null,{"className":"font-display font-default font-xs text-wrap-balance neutral-on-background-strong margin-bottom-l","style":{},"children":"Page Not Found"}],["$","span",null,{"className":"neutral-on-background-weak","style":{},"children":"The page you are looking for does not exist."}]]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$f"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@d","v":"$e","s":"$f"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shrinidhi M — Portfolio"}],["$","meta","1",{"name":"description","content":"Full-stack web, AI/LLM, and data analytics portfolio of Shrinidhi M — MCA candidate, published DRISHTI-2026 researcher, and UGC NET-qualified developer from Mangalore, India."}],["$","link","2",{"rel":"canonical","href":"https://shrinidhim13.github.io/"}],["$","meta","3",{"property":"og:title","content":"Shrinidhi M — Portfolio"}],["$","meta","4",{"property":"og:description","content":"Full-stack web, AI/LLM, and data analytics portfolio of Shrinidhi M — MCA candidate, published DRISHTI-2026 researcher, and UGC NET-qualified developer from Mangalore, India."}],["$","meta","5",{"property":"og:url","content":"https://shrinidhim13.github.io/"}],["$","meta","6",{"property":"og:image","content":"https://shrinidhim13.github.io/images/og/home.jpg"}],["$","meta","7",{"property":"og:image:alt","content":"Shrinidhi M — Portfolio"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Shrinidhi M — Portfolio"}],["$","meta","11",{"name":"twitter:description","content":"Full-stack web, AI/LLM, and data analytics portfolio of Shrinidhi M — MCA candidate, published DRISHTI-2026 researcher, and UGC NET-qualified developer from Mangalore, India."}],["$","meta","12",{"name":"twitter:image","content":"https://shrinidhim13.github.io/images/og/home.jpg"}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.16mjq2yxd2sby.ico","sizes":"32x32","type":"image/x-icon"}],["$","$L19","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$f"}},"u":"$@1b","b":"3rF3qRhheDRqvRRVXiwE2"}
+13:null
+1b:true
+f:300
+f:C
+d:"$undefined"
+1a:"$undefined"
+14:"$undefined"

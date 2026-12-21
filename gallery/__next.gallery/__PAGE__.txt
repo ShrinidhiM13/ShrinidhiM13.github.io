@@ -1,0 +1,36 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0s__an9thyjmh.js"
+4:"/_next/static/chunks/2_ory6qr-6bfn.js"
+5:"/_next/static/chunks/2v5ma66opa-fz.js"
+6:"/_next/static/chunks/2l7iyq83zeq8e.js"
+7:"/_next/static/chunks/3hsw-c4_b6n7n.js"
+8:"/_next/static/chunks/2w4zzxi2c7rsq.js"
+9:"/_next/static/chunks/1uvgdd6hbv5_v.js"
+a:"/_next/static/chunks/2if-nakmgdkzu.js"
+b:I[39756,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+c:I[37457,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$3","$4","$5","$6","$7","$8","$9","$a"],"IconMark"]
+e:X
+e:C
+f:X
+11:T968,{"@context":"https://schema.org","@type":"ImageGallery","@id":"https://shrinidhim13.github.io/gallery#gallery","url":"https://shrinidhim13.github.io/gallery","name":"Gallery – Shrinidhi M","description":"Moments from hackathons, conferences, campus life, and treks — Shrinidhi M","author":{"@type":"Person","name":"Shrinidhi M","url":"https://shrinidhim13.github.io"},"image":[{"@type":"ImageObject","contentUrl":"https://shrinidhim13.github.io/images/gallery/forgex-hackathon-2026.jpg","url":"https://shrinidhim13.github.io/images/gallery/forgex-hackathon-2026.jpg","name":"ForgeX 2026 Hackathon — Pace Wisdom Solutions","caption":"Shrinidhi M at ForgeX 2026 Hackathon hosted by Pace Wisdom Solutions","width":1142,"height":1400,"dateCreated":"2026","creator":{"@type":"Person","name":"Shrinidhi M","url":"https://shrinidhim13.github.io"},"creditText":"Shrinidhi M","copyrightNotice":"© 2026 Shrinidhi M"},{"@type":"ImageObject","contentUrl":"https://shrinidhim13.github.io/images/gallery/western-ghats-trek.jpg","url":"https://shrinidhim13.github.io/images/gallery/western-ghats-trek.jpg","name":"Western Ghats Trek","caption":"Shrinidhi M trekking in the misty Western Ghats","width":1400,"height":1050,"dateCreated":"2025","creator":{"@type":"Person","name":"Shrinidhi M","url":"https://shrinidhim13.github.io"},"creditText":"Shrinidhi M","copyrightNotice":"© 2025 Shrinidhi M"},{"@type":"ImageObject","contentUrl":"https://shrinidhim13.github.io/images/gallery/campus-portrait.jpg","url":"https://shrinidhim13.github.io/images/gallery/campus-portrait.jpg","name":"Traditional Day Portrait","caption":"Shrinidhi M outdoor traditional portrait","width":1028,"height":1400,"dateCreated":"2026","creator":{"@type":"Person","name":"Shrinidhi M","url":"https://shrinidhim13.github.io"},"creditText":"Shrinidhi M","copyrightNotice":"© 2026 Shrinidhi M"},{"@type":"ImageObject","contentUrl":"https://shrinidhim13.github.io/images/gallery/drishti-conference-2026.jpg","url":"https://shrinidhim13.github.io/images/gallery/drishti-conference-2026.jpg","name":"DRISHTI-2026 International Conference — VCET Puttur","caption":"Shrinidhi M at DRISHTI-2026 4th International Conference at VCET Puttur","width":1050,"height":1400,"dateCreated":"2026","creator":{"@type":"Person","name":"Shrinidhi M","url":"https://shrinidhim13.github.io"},"creditText":"Shrinidhi M","copyrightNotice":"© 2026 Shrinidhi M"}]}10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"display-flex position-relative fill-width max-width-l","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$11"}}],["$","script",null,{"id":"schema-webPage-/gallery","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"url\":\"https://shrinidhim13.github.io/gallery\",\"sameAs\":[],\"headline\":\"Gallery – Shrinidhi M\",\"description\":\"Moments from hackathons, conferences, campus life, and treks — Shrinidhi M\",\"image\":\"https://shrinidhim13.github.io/images/og/home.jpg\",\"author\":{\"@type\":\"Person\",\"name\":\"Shrinidhi M\",\"url\":\"https://shrinidhim13.github.io/gallery\",\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://shrinidhim13.github.io/images/avatar.jpg\"}}}"}}],"$L12"]}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$f"}}]]
+1:[["children",{"s":"gallery","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@d","v":"$e","s":"$f"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Gallery – Shrinidhi M"}],["$","meta","1",{"name":"description","content":"Moments from hackathons, conferences, campus life, and treks — Shrinidhi M"}],["$","link","2",{"rel":"canonical","href":"https://shrinidhim13.github.io/gallery/"}],["$","meta","3",{"property":"og:title","content":"Gallery – Shrinidhi M"}],["$","meta","4",{"property":"og:description","content":"Moments from hackathons, conferences, campus life, and treks — Shrinidhi M"}],["$","meta","5",{"property":"og:url","content":"https://shrinidhim13.github.io/gallery/"}],["$","meta","6",{"property":"og:image","content":"https://shrinidhim13.github.io/images/og/home.jpg"}],["$","meta","7",{"property":"og:image:alt","content":"Gallery – Shrinidhi M"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Gallery – Shrinidhi M"}],["$","meta","11",{"name":"twitter:description","content":"Moments from hackathons, conferences, campus life, and treks — Shrinidhi M"}],["$","meta","12",{"name":"twitter:image","content":"https://shrinidhim13.github.io/images/og/home.jpg"}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.16mjq2yxd2sby.ico","sizes":"32x32","type":"image/x-icon"}],["$","$L1b","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$f"}},"u":"$@1d","b":"3rF3qRhheDRqvRRVXiwE2"}
+1e:"/_next/static/chunks/194mf8dd59-x5.js"
+1f:I[11217,["$3","$4","$5","$6","$7","$8","$9","$a","$1e"],"default"]
+20:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"OutletBoundary"]
+12:["$","$L1f",null,{"dimensions":{"/images/gallery/forgex-hackathon-2026.jpg":{"width":1142,"height":1400},"/images/gallery/campus-portrait.jpg":{"width":1028,"height":1400},"/images/gallery/drishti-conference-2026.jpg":{"width":1050,"height":1400},"/images/gallery/western-ghats-trek.jpg":{"width":1400,"height":1050}}}]
+13:["$","script","script-0",{"src":"/_next/static/chunks/194mf8dd59-x5.js","async":true}]
+14:["$","$L20",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+1d:true
+f:300
+21:null
+f:C
+d:"$undefined"
+1c:"$undefined"
+15:"$undefined"

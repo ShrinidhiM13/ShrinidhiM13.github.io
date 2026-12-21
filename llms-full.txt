@@ -1,0 +1,322 @@
+# Shrinidhi M
+
+> Full-stack web, AI/LLM, and data analytics portfolio of Shrinidhi M — MCA candidate, published DRISHTI-2026 researcher, and UGC NET-qualified developer from Mangalore, India.
+
+Aspiring IT professional pursuing an MCA degree with a strong foundation in computer science and programming. Eager to apply my skills in a dynamic role within a leading organization. Known for being a fast learner, able to adapt quickly to new challenges. Outside coursework, I build full-stack and AI projects, compete in hackathons (6+), hold a UGC NET June 2026 qualification (94.19 percentile), and presented a research paper at DRISHTI-2026.
+
+## Contact
+- GitHub: https://github.com/ShrinidhiM13
+- LinkedIn: https://www.linkedin.com/in/shrinidhim2004/
+- Email: mailto:shrinidhim9168@gmail.com
+
+## Work Experience
+- Freelance Web Developer — Mangalore, India, Arkatva.in (Present)
+  - Designed, developed, and deployed 5 client websites end-to-end, managing requirements, implementation, and delivery.
+- Data Analytics & Business Intelligence Intern (90+ hrs), Career Ladder Technologies Pvt. Ltd. (Jun 2026 – Aug 2026)
+  - Completed a 90+ hour internship focused on data analytics, reporting, and business intelligence workflows.
+- Graduate Engineering Trainee — Mangalore, India, UnifyCX (Jul 2025 – Oct 2025)
+  - Supported Bluehost & HostGator via live chat, resolving MySQL, cPanel, DNS, domain, WordPress, email, and billing issues.
+  - Troubleshot server and website issues efficiently using shell commands, phpMyAdmin, and hosting control panels. LinkedIn post ↗
+
+## Education
+- Canara College, Mangalore: Master of Computer Applications (MCA) · Nov 2025 – Nov 2027 (Expected) · Current: 80.9% · LinkedIn post ↗
+- SDM College of Business Management, Mangalore: Bachelor of Computer Applications (BCA) · Jul 2022 – Jul 2025 · 85.7% · LinkedIn post ↗
+- DR NSAM PU College, Mangalore: II PUC (Pre-University) · Jun 2020 – Apr 2022 · 85%
+
+## Technical Skills
+- Languages: Core programming and database languages used across projects and internships.
+- Frameworks & Web: Building full-stack web apps, REST APIs, and responsive client sites.
+- AI, ML & Data: LLM workflows, grounded extraction, supervised ML, and analytics tooling.
+- Cloud & Tools: Deployment, version control, containers, and server hosting administration.
+
+# Projects
+
+## DischargeLoop
+
+URL: https://shrinidhim13.github.io/work/dischargeloop
+Published: 2026-12-07
+
+> AI-powered post-discharge care assistant built at ForgeX 2026 Hackathon (Pace Wisdom Solutions) automating care plans, voice calls, and patient follow-ups via HeyKoala AI.
+
+## Links
+
+- **GitHub Repository (Public):** [ShrinidhiM13/ForgeX-hackathon-arkatva](https://github.com/ShrinidhiM13/ForgeX-hackathon-arkatva)
+- **LinkedIn Post (Dec 7, 2026):** [ForgeX 2026 Hackathon — DischargeLoop](https://www.linkedin.com/feed/update/urn:li:activity:7535697654417137664/)
+
+## Overview
+
+Built **DischargeLoop** during the 2-day **ForgeX 2026 Hackathon** organized by **Pace Wisdom Solutions** (team of 2, with teammate **Anish Poojary**). DischargeLoop is an AI-powered post-discharge care assistant that replaces manual hospital follow-up calls with an automated, structured workflow.
+
+## How It Works
+
+1. **Discharge Summary Analysis** — Parses uploaded PDF discharge summaries using **PyMuPDF** with **PII redaction** before sending text to the LLM.
+2. **Follow-Up Care Plan Generation** — Generates structured patient follow-up schedules and instructions using **LangGraph / LangChain / OpenAI**.
+3. **Automated AI Voice Calls** — Places outbound calls and patient reminders through the **HeyKoala AI API**.
+4. **Response Tracking & Escalations** — Receives webhook responses, tracks patient adherence, and escalates flagged responses to clinical staff via Doctor, Nurse, and Admin portals.
+
+## Tech Stack
+
+- **Backend & AI:** Python, Flask, LangGraph, LangChain, OpenAI API, HeyKoala AI API, PyMuPDF, APScheduler
+- **Data & Caching:** SQLAlchemy, MySQL, Redis
+- **Frontend & Deployment:** Responsive PWA (Doctor / Nurse / Admin dashboards), Vercel
+
+
+## Student Organization System
+
+URL: https://shrinidhim13.github.io/work/student-organization-system
+Published: 2026-10-12
+
+> All-in-one campus club management platform (Skyline) built in 24 hours at the Odoo x NMIT Bangalore Hackathon ’26 onsite finals.
+
+## Links
+
+- **GitHub Repository (Public):** [ShrinidhiM13/Student_Organization_System_Odoo](https://github.com/ShrinidhiM13/Student_Organization_System_Odoo)
+- **LinkedIn Post — Finals (Oct 12, 2026):** [Odoo x NMIT Bangalore Hackathon ’26 (10–11 Oct 2026)](https://www.linkedin.com/feed/update/urn:li:activity:7515427223886024704/)
+- **LinkedIn Post — Virtual Round Selection (Sep 2, 2026):** [Qualified for Finals with Dayflow HRMS](https://www.linkedin.com/feed/update/urn:li:activity:7500870163916050432/)
+
+## Overview
+
+Built **Skyline — Student Organization System** during the 24-hour onsite final round of **Odoo x NMIT Bangalore Hackathon ’26** (**10–11 October 2026**, hosted by DataWiz NMIT, Nitte Meenakshi Institute of Technology), in a team of 2 with **Anish Poojary**.
+
+## Key Features
+
+- **Memberships & Governance:** Role-based portals, student IDs, and executive term governance.
+- **Events & Ticketing:** Event scheduling, ticketing, verified QR check-in, and seat-hold management.
+- **Volunteers & Merchandise:** Volunteer coordination, club merchandise, and campus craft exhibition listings.
+- **Finances & Fundraising:** Fundraising drives, treasury tracking, claims, and financial reporting.
+
+## Tech Stack
+
+- **Backend:** Node.js, Express, TypeScript, Prisma ORM, PostgreSQL, Redis, Razorpay, Cloudinary, Nodemailer
+- **Frontend:** React, Vite, TypeScript, Tailwind CSS
+
+
+## ArkHRMS
+
+URL: https://shrinidhim13.github.io/work/arkhrms
+Published: 2026-09-17
+
+> Multi-tenant HRMS SaaS built with PHP Laravel, MySQL, Redis, and PWA featuring Platform, Admin, and Employee portals.
+
+## Repository Visibility
+
+This project lives in a **private repository**, so the source code link is not publicly listed.
+
+## Overview
+
+**ArkHRMS** is a multi-tenant Human Resource Management System (HRMS) SaaS engineered to streamline day-to-day HR operations across multiple organizations with strict role isolation.
+
+## Key Features
+
+- **Three Dedicated Portals:** Separate **Platform**, **Organization Admin**, and **Employee** portals.
+- **Attendance & Leave Workflows:** Daily check-in/check-out, attendance regularization, leave types, and approval workflows.
+- **Payroll & Employee Records:** Departments, designations, employee profiles, document management, and salary structures.
+- **Operations & Governance:** Audit logs, support tickets with scoped support access grants, and **PWA** install support with push notifications.
+
+## Tech Stack
+
+- **Backend:** PHP 8.3, Laravel, MySQL, Redis (`predis`)
+- **Frontend:** Tailwind CSS, Alpine.js, Vite, Progressive Web App (PWA)
+
+
+## Hospital Readmission Prediction
+
+URL: https://shrinidhim13.github.io/work/hospital-readmission-prediction
+Published: 2026-08-05
+
+> End-to-end machine learning pipeline and interactive analytics dashboard predicting 30-day hospital readmission risk (94.6% accuracy, 0.9882 ROC-AUC).
+
+## Links
+
+- **GitHub Repository (Public):** [ShrinidhiM13/pds-final](https://github.com/ShrinidhiM13/pds-final)
+
+## Overview
+
+An end-to-end supervised ML pipeline and web dashboard built to predict 30-day hospital readmission risk (`readmitted_30d`) across **88,138 synthetic admission records** spanning **30 clinical, demographic, physiological, and financial features**.
+
+## Model Evaluation
+
+Trained and evaluated on an 80/20 train-test split (17,628 test instances):
+
+| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Random Forest (100 trees)** | **94.6%** | 93.2% | 89.8% | 91.5% | **0.9882** |
+| Logistic Regression (baseline) | 88.4% | 83.5% | 79.4% | 81.4% | 0.9548 |
+
+## Features & Deployment
+
+- **Risk Prediction API:** Accepts clinical inputs, applies label encoding, returns exact probability %, risk tier (`HIGH` / `MODERATE` / `LOW`), and contributing factors.
+- **Interactive Analytics:** Visualized with **Chart.js** across model diagnostics and cohort distributions.
+- **Deployment:** Deployed cleanly as a Flask serverless application on **Vercel**.
+
+## Tech Stack
+
+- Python, Flask, scikit-learn, pandas, NumPy, joblib, Chart.js, Vercel
+
+
+## LeadGen Tool
+
+URL: https://shrinidhim13.github.io/work/leadgen-tool
+Published: 2026-07-09
+
+> Automated local business lead-generation platform for web agencies with HTTP/SSL auditing, DeepSeek AI cold-outreach generation, CRM filtering, and AWS CloudFormation.
+
+## Repository Visibility
+
+This project lives in a **private repository**, so the source code link is not publicly listed.
+
+## Overview
+
+**LeadGen Tool** is an automated local-business discovery and outreach platform built specifically for web agencies to find prospects, audit existing websites, and craft tailored pitches asynchronously.
+
+## Key Features
+
+- **Automated Business Discovery:** Queries local businesses by keyword and location using the **Serper Places API**.
+- **Website & SSL Auditor:** Checks HTTP status codes, SSL certificate validity, mobile viewport setup, and basic design heuristics via cURL.
+- **AI Outreach Copywriter:** Uses the **DeepSeek API** to generate concise, customized 50–60 word cold outreach messages, editable via a prompt-setup UI.
+- **Async CLI Runner & CRM Dashboard:** Background PHP CLI workers update progress in real time; dashboard supports filtering, bulk status updates, and quick WhatsApp/email outreach links.
+- **Infrastructure:** Includes an **AWS CloudFormation** template and deployment script for EC2 provisioning.
+
+## Tech Stack
+
+- PHP 8.2+, MySQL (PDO), JavaScript, DeepSeek API, Serper Places API, AWS (EC2, CloudFormation)
+
+# Highlights
+
+## DRISHTI-2026: Grounded Supplier Extraction with Small Local LLMs
+
+URL: https://shrinidhim13.github.io/blog/drishti-2026-research-paper
+Published: 2026-12-18
+
+> Presented research paper on trustworthy supplier information extraction from web pages using small local LLMs with source grounding on 18 December 2026.
+
+## Publication Details
+
+- **Paper Title:** *“Trustworthy Extraction of Supplier Information from Web Pages Using Small Local LLMs with Source Grounding”*
+- **Conference:** 4th International Conference **DRISHTI-2026** (*A New Era in Management & Technology*)
+- **Venue:** Vivekananda College of Engineering & Technology (VCET), Puttur, D.K., Karnataka
+- **Date:** 18 December 2026
+- **ISBN:** `978-93-346-4550-7`
+- **Guidance:** Dr. Shashidhar Kini K
+- **LinkedIn Post:** [View post & certificate on LinkedIn ↗](https://www.linkedin.com/feed/update/urn:li:activity:7539711270174883840/)
+
+## Certificate Record
+
+- **Certificate Type:** Certificate of Participation (Paper Presentation)
+- **Institution:** Vivekananda College of Engineering & Technology, Puttur (Affiliated to VTU, Belagavi; Approved by AICTE, New Delhi)
+- **Conference Convenors:** Dr. Robin Manohar Shinde (Director, MBA) & Dr. Jothimani K. (Director, MCA)
+- **Chairperson:** Dr. Purushothama Chippar (Principal, VCET)
+
+## Summary
+
+Presented our work exploring how **small local LLMs** combined with **source grounding** can extract supplier information from web pages reliably while reducing hallucinations and keeping extracted fields traceable to their source text. Rewarding experience engaging with delegates and gathering feedback from fellow researchers.
+
+
+## 6+ Hackathons: From 24-Hour Sprints to AI Products
+
+URL: https://shrinidhim13.github.io/blog/hackathons-and-builds
+Published: 2026-12-07
+
+> Highlights from participating in 6+ college and company-organized hackathons, with direct LinkedIn posts and public GitHub repositories.
+
+Participated in **6+ hackathons** organized by colleges and companies — shipping working full-stack, real-time, and AI applications under 24–48 hour deadlines.
+
+## Featured Hackathons & Links
+
+| Event | Date | Project | Links |
+| :--- | :--- | :--- | :--- |
+| **ForgeX 2026 Hackathon** *(Pace Wisdom Solutions, 2-day)* | Dec 2026 | **DischargeLoop** — AI post-discharge care assistant (HeyKoala AI API) | [GitHub](https://github.com/ShrinidhiM13/ForgeX-hackathon-arkatva) · [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7535697654417137664/) |
+| **Odoo x NMIT Bangalore ’26 Finals** *(24-hr onsite, DataWiz NMIT)* | 10–11 Oct 2026 | **Student Organization System (Skyline)** — Campus club platform | [GitHub](https://github.com/ShrinidhiM13/Student_Organization_System_Odoo) · [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7515427223886024704/) |
+| **Odoo x NMIT Bangalore ’26 Virtual Round** *(Selected for Finals)* | Sep 2026 | **Dayflow** — HRMS prototype (employees, attendance, leave, payroll) | [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7500870163916050432/) |
+| **Odoo Hackathon 2026** *(Virtual Round)* | 12 Jul 2026 | **TransitOps** — Real-time fleet logistics control room | [GitHub](https://github.com/ShrinidhiM13/TransitOpsOdooHackathon2026) · [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7482052590671818752/) |
+| **Solveathon 1.0** *(Srinivas Institute, Valachil, 24-hr)* | 20 Feb 2026 | **PlacementPro** — Web + Android campus placement suite | [GitHub](https://github.com/ShrinidhiM13/placementpro) · [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7434260071318036480/) |
+
+## Highlights
+
+- **DischargeLoop (ForgeX 2026):** Built with teammate Anish Poojary — PDF discharge summary parsing, care plan generation, HeyKoala AI automated voice calls, and escalation tracking.
+- **Odoo x NMIT Bangalore ’26:** Qualified via virtual round with **Dayflow HRMS** and completed the 24-hour onsite final round building **Skyline Student Organization System** (Certificate of Participation dated 10–11 October 2026).
+- **TransitOps (Odoo Hackathon ’26):** Full-stack control room (`Next.js 15`, `Express`, `TypeScript`, `MySQL`, `WebSockets`, `JWT`, `Recharts`) + first virtual hackathon interview.
+- **PlacementPro (Solveathon 1.0):** Built in a team of 4 — covering Student, Alumni, and TPO portals with eligibility filtering, resume builder, interview scheduling, and analytics.
+
+
+## UGC-NET June 2026 Qualified — 94.19 Percentile
+
+URL: https://shrinidhim13.github.io/blog/ugc-net-june-2026
+Published: 2026-09-01
+
+> Qualified for Assistant Professor and Ph.D. Admission in UGC-NET June 2026 with 172/300 (94.1958372 percentile) in Computer Science and Applications.
+
+## Official Scorecard Summary
+
+- **Exam:** UGC-NET **June 2026** (University Grants Commission / National Testing Agency)
+- **Subject:** `(087) Computer Science and Applications`
+- **Total Score:** **172 / 300** (Paper 1 + Paper 2)
+- **Percentile:** **94.1958372** (*94.19 percentile*)
+- **Candidates Appeared:** 44,537 (56,502 registered)
+- **Category:** Gen-EWS *(also cleared the Ph.D. cutoff under the General category)*
+- **Result:** **Qualified for Assistant Professor & Admission to Ph.D.**
+- **LinkedIn Post:** [View post & scorecard on LinkedIn ↗](https://www.linkedin.com/feed/update/urn:li:activity:7500587766771101697/)
+
+## Context
+
+Attempted UGC-NET June 2026 while pursuing MCA, preparing briefly with Paper 1 videos and previous-year papers — and even built a quick Python script to verify the answer key before the official result dropped at midnight. Next target: **JRF** after completing the Master's degree.
+
+
+## Awards, Competition Certificates & Workshops
+
+URL: https://shrinidhim13.github.io/blog/awards-competitions-and-certificates
+Published: 2025-12-05
+
+> Complete verified record of inter-college coding and web design certificates, exact dates, the Rajya Puraskar Award, and workshops with LinkedIn links.
+
+## Inter-College Coding & Web Design Competitions
+
+Dates and official event titles verified directly from certificates, trophies, and LinkedIn posts:
+
+| Fest & Institution | Event | Result | Event Date | LinkedIn |
+| :--- | :--- | :--- | :--- | :--- |
+| **Medha'25** · SDIT | Code Web *(team)* | **2nd Place** | Dec 2025 *(post)* | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7402755763623911424/) |
+| **Joshiana 14.0** · St Joseph Engineering College, Mangaluru | Web Fusion / Web Design *(PG, team)* | **1st Place** | 21–22 Nov 2025 | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7398190362508328960/) |
+| **AAKAR 2025** · AJIET Mangaluru | Developer's Dilemma *(5-hr full-stack, team)* | **2nd Place** | 21–22 May 2025 | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7331295585771167744/) |
+| **InfoVision 2025** · AIMIT, St Aloysius, Mangaluru | Web Designing | **2nd Place** | 9 May 2025 | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7331205866743836672/) |
+| **YENIXA 2.0 (Yenixia 2025)** · Yenepoya University, Kuluru | Dungeon of Designs *(Web Designing, team)* | **1st Place** | 8–9 Apr 2025 | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7315742334321586177/) |
+| **TECH YUVA-25** · Srinivas Univ. IET, Mukka | Brand Builder *(Web Designing, team)* | **1st Place** | 12 Mar 2025 | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7305563847543701506/) |
+| **Medha 2K25** · Shree Devi Institute of Technology, Kenjar | Spidy — Weaving the Web of Logic *(team)* | **1st Place** | Mar 2025 *(post)* | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7303691281136766976/) |
+| **EKASHUNYAM** · SDM College (Autonomous), Ujire | Web Designing | Participant | 30 Apr 2024 | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7303690161014329344/) |
+| **NAVIGATE 2K24** · MAPS College, Mangalore | Coding & Debugging *(Merchant Militia)* | **1st Place** | 12 Apr 2024 | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7303689593453744129/) |
+| **Infovision 2024** · AIMIT, St Aloysius, Mangaluru | Web Designing | Participant | 1 Mar 2024 | [Post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7303689122995388417/) |
+
+## Honors & Awards
+
+- **Rajya Puraskar Award** — Conferred by **Bharath Scouts and Guides, Karnataka**.
+
+## Workshops & Seminars
+
+- **Two-Day Hands-On Workshop on Cybersecurity & Ethical Hacking** — Conducted by **EDHERO** (Kochi, Kerala) at **Canara College, Mangalore**.
+- **National Level Wikipedia Workshop** — Participant at **SDM College of Business Management, Mangalore**.
+
+
+## Campus Tech Leadership, Events & Teaching
+
+URL: https://shrinidhim13.github.io/blog/leadership-and-campus-initiatives
+Published: 2025-03-17
+
+> Organizing college coding events, building the SYGMA 2025 fest website, peer teaching networking concepts, and community extension activities.
+
+## SYGMA 2025 — PARADOX (SDM College of Business Management)
+
+- **Fest Website (Mar 2025):** Built a responsive HTML/CSS/JS fest website with teammate Anish N Poojary covering event details, rules, registrations, and schedules (`14 March 2025`).
+  - Live mirror: [shrinidhim13.github.io/sygma25](https://shrinidhim13.github.io/sygma25/) · Official domain listed on poster: `sygma.sdm.ac.in`
+  - LinkedIn Post: [SYGMA 2025 Website ↗](https://www.linkedin.com/feed/update/urn:li:activity:7304092271971340288/)
+- **Syntax Saga — Event Head (14 Mar 2025):** Co-led the coding competition alongside Sharan Kumar.
+  - LinkedIn Post: [Syntax Saga Event Head ↗](https://www.linkedin.com/feed/update/urn:li:activity:7307306382666407936/)
+
+## Inspire 2024 — Coding & Debugging Lead
+
+- **30 October 2024:** Led the Coding and Debugging event at **Inspire 2024** (SDM College of Business Management) alongside Sharan.
+- LinkedIn Post: [Inspire 2024 ↗](https://www.linkedin.com/feed/update/urn:li:ugcPost:7265923861022416896/)
+
+## Peer Teaching & Extension Activity
+
+- **Computer Communication & Networking (14 Nov 2024):** Taught *Connection Release* (asymmetric & symmetric release) to 2nd-year students at SDMCBM. [LinkedIn Post ↗](https://www.linkedin.com/feed/update/urn:li:ugcPost:7267165615172259840/)
+- **Ladyhill Higher Primary School Outreach (Nov 2024):** Conducted interactive presentations, games, and quizzes as part of a college extension activity. [LinkedIn Post ↗](https://www.linkedin.com/feed/update/urn:li:ugcPost:7264277675291099137/)
