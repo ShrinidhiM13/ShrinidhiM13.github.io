@@ -59,7 +59,7 @@ export function Navbar() {
       >
         <a href="#top" className="nav-avatar-link" aria-label="Shrinidhi M — Home">
           <img
-            src="/images/hero.jpg"
+            src="/images/hero.png"
             alt=""
             width={28}
             height={28}

@@ -18,70 +18,69 @@ export default function HomePage() {
       <Navbar />
       <div className="page-shell">
         <main id="main">
-          {/* 1. Hero */}
+          {/* 1. Hero (Desktop flex split, transparent PNG cutout) */}
           <section id="top" className="hero">
-            <div className="inner">
-              <p className="hero-eyebrow">{PROFILE.location}</p>
-              <h1 className="hero-title">
-                {PROFILE.name}
-                <br />
-                <em>Software Developer</em>
-              </h1>
-              <p className="hero-sub">{PROFILE.heroIntro}</p>
+            <div className="inner hero-flex">
+              <div className="hero-content">
+                <p className="hero-eyebrow">{PROFILE.location}</p>
+                <h1 className="hero-title">
+                  {PROFILE.name}
+                  <br />
+                  <em>Software Developer</em>
+                </h1>
+                <p className="hero-sub">{PROFILE.heroIntro}</p>
 
-              <div className="hero-ctas">
-                <a href="#work" className="pill-pair pill-pair-primary">
-                  <span className="pill-label">View selected work</span>
-                  <span className="pill-circle" aria-hidden="true">
-                    <ArrowDownIcon size={14} />
-                  </span>
-                </a>
-                <a
-                  href={PROFILE.resume}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="pill-pair pill-pair-secondary"
-                >
-                  <span className="pill-label">Download resume</span>
-                  <span className="pill-circle" aria-hidden="true">
-                    <ArrowUpRightIcon size={14} />
-                  </span>
-                </a>
+                <div className="hero-ctas">
+                  <a href="#work" className="pill-pair pill-pair-primary">
+                    <span className="pill-label">View selected work</span>
+                    <span className="pill-circle" aria-hidden="true">
+                      <ArrowDownIcon size={14} />
+                    </span>
+                  </a>
+                  <a
+                    href={PROFILE.resume}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="pill-pair pill-pair-secondary"
+                  >
+                    <span className="pill-label">Download resume</span>
+                    <span className="pill-circle" aria-hidden="true">
+                      <ArrowUpRightIcon size={14} />
+                    </span>
+                  </a>
+                </div>
+
+                <div className="hero-links">
+                  <a
+                    href={PROFILE.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="micro-link"
+                  >
+                    <span>GitHub</span>
+                    <ArrowUpRightIcon size={11} />
+                  </a>
+                  <a
+                    href={PROFILE.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="micro-link"
+                  >
+                    <span>LinkedIn</span>
+                    <ArrowUpRightIcon size={11} />
+                  </a>
+                  <a href={`mailto:${PROFILE.email}`} className="micro-link">
+                    <span>Email</span>
+                  </a>
+                </div>
               </div>
 
-              <div className="hero-links">
-                <a
-                  href={PROFILE.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="micro-link"
-                >
-                  <span>GitHub</span>
-                  <ArrowUpRightIcon size={11} />
-                </a>
-                <a
-                  href={PROFILE.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="micro-link"
-                >
-                  <span>LinkedIn</span>
-                  <ArrowUpRightIcon size={11} />
-                </a>
-                <a href={`mailto:${PROFILE.email}`} className="micro-link">
-                  <span>Email</span>
-                </a>
-              </div>
-
-              <div className="hero-portrait-stage">
+              <div className="hero-media">
                 <img
-                  src="/images/hero.jpg"
+                  src="/images/hero.png"
                   alt="Shrinidhi M"
-                  width={960}
-                  height={1200}
                   className="hero-portrait"
                 />
-                <div className="hero-portrait-fade" aria-hidden="true" />
               </div>
             </div>
           </section>
